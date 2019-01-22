@@ -1,0 +1,2 @@
+The Quadrant Pro divides things into important and urgent, important but not urgent, urgent but not important, not important and not urgent.
+Support fast record and management, automatically summarize the quantity, and improve work efficiency.
